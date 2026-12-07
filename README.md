@@ -1,6 +1,6 @@
 # About Me
 
-I am currently learning **Python** and **Java** and continuously improving my software development skills by building practical projects.
+I am currently learning **Python** and **SQL** and continuously improving my software development skills by building practical projects.
 
 - Software Development student at Ala-Too International University
 - Interested in Data Software Engineering
@@ -10,7 +10,7 @@ I am currently learning **Python** and **Java** and continuously improving my so
 ## Skills
 
 - Python
-- Java
+- SQL
 
 ## Projects
 
@@ -32,5 +32,4 @@ An Arduino-based robotic arm controlled with servo motors and an IR remote contr
 ##  Currently Learning
 
 - Python
-- Java
 - Data Engineering
