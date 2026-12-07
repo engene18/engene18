@@ -2,7 +2,7 @@
 
 I am currently learning **Python** and **Java** and continuously improving my software development skills by building practical projects.
 
-- Software Development student at Ala-Too IT & Business College
+- Software Development student at Ala-Too International University
 - Interested in Data Software Engineering
 - Passionate about learning new technologies and solving real-world problems
 - Always looking for opportunities to grow as a software developer
